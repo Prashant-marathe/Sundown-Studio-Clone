@@ -131,7 +131,7 @@ nav .nav-links h4:hover a {
   min-height: 100vh;
   position: relative;
   background-color: var(--bg-primary);
-  z-index: 1;
+  /* z-index: 1; */
 }
 
 #page2 video {
@@ -139,13 +139,13 @@ nav .nav-links h4:hover a {
   padding: 0 3vh;
   object-fit: cover;
   position: relative;
-  z-index: 100;
+  z-index: 7;
   border-radius: 70px;
 }
 
 #ball-wrapper {
   position: relative;
-  z-index: -1;
+  z-index: 5;
 }
 
 .ball {
@@ -244,6 +244,8 @@ nav .nav-links h4:hover a {
   line-height: 0.9;
   font-weight: 700;
   font-size: 60px;
+  position: relative;
+  z-index: 10;
 }
 
 #page2Main #right img {
@@ -504,7 +506,7 @@ svg {
 }
 
 /* swiper */
-#page4 .swiper {
+#page4 .swiper{
   width: 100%;
   height: 100%;
   padding: 8vh 0;
@@ -693,6 +695,7 @@ svg {
   #page1 nav .nav-links{
     gap: 10px;
   }
+
   
   #page1 nav .nav-links h4{
     font-size: 12px;
@@ -701,21 +704,30 @@ svg {
 
   #page1 #center{
     min-height: 70vh;
-    width: 100%;
+    /* width: 100%; */
     align-items: flex-start;
-    gap: 20px;
+    gap: 40px;
     padding: 20px;
     justify-content: center;
     flex-direction: column-reverse;
+    min-width: unset;
   }
 
   #page1 #center #left p{
-    white-space: pre-wrap;
+    white-space: unset;
     font-size: 14px;
+    text-align: left;
     line-height: 1.1;
     /* text-wrap: wrap; */
   }
-  .ball-wrapper {
+
+  #page1 #center #right h1{
+    font-size: 60px;
+    white-space: unset;
+    text-align: left;
+  }
+
+  /* .ball-wrapper {
   display: none;
   }
 
@@ -727,17 +739,12 @@ svg {
   }
   .ball2 {
     display: none;
-  }
+  } */
 
 
-  #page1 #center #right h1{
-    font-size: 60px;
-    white-space: pre-wrap;
-    text-align: center;
-  }
 
   #page2 video{
-    padding: 0 1vw;
+    padding: 0 2vw;
   }
 
   #marquee .marquee-container .text{
@@ -746,13 +753,13 @@ svg {
 
 
   .ball1 {
-    width: 500px;
-    height: 500px;
+    width: 200px;
+    height: 200px;
   }
 
   .ball2 {
-    width: 500px;
-    height: 300px;
+    width: 200px;
+    height: 250px;
   }
 
   #marquee .marquee-container .dot{
@@ -873,10 +880,11 @@ svg {
   #page4 .swiper-slide {
     width: 100%;
     height: auto;
-    border-left: none;
+    border-left: 1px solid #828282;
     padding: 20px;
     font-size: 16px;
   }
+
 
   #page5 {
     height: auto;
@@ -888,26 +896,40 @@ svg {
   #footer {
     padding: 2vh 3vw;
     overflow-x: hidden;
+    justify-content: space-between;
   }
 
   #footer #footerTop {
-    padding: 2vw 2vw;
-    gap: 8px;
-    align-items: flex-start;
+    padding: 2vw 0;
+    flex-direction: column;
+    margin-bottom: 8vh;
+    gap: 18px;
+    align-items: center;
+  }
+  
+  #footer #footerTop #topLeft{
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    flex-direction: row;
+    gap: 20px;
   }
 
   #footer #footerTop #topLeft h3 {
-    font-size: 22px;
+    font-size: 20px;
   }
 
   #footer #footerTop #topRight {
-    width: 45%;
+    width:100%;
     gap: 16px;
+    align-items: center;
+    justify-content: center;
   }
 
   #footer #footerTop #topRight h4 {
     font-size: 13px;
     font-weight: 400;
+    text-align: center;
   }
 
   #footer #footerTop #topRight h5 {
@@ -915,19 +937,26 @@ svg {
   }
 
   #footer #footerBottom {
+    margin-top: 8vh;
     width: 100%;
+    position: absolute;
+    padding: 6vw 3vw;
+    bottom: 0;
   }
 
   #footer #footerBottom img {
     width: 100%;
     height: auto;
-    padding: 0.5vh 0;
+    padding: 0.5vh;
+    margin-bottom: 20px;
   }
 
   #footer #footerBottom #bottomSocial {
     flex-wrap: wrap;
     gap: 8px;
-    justify-content: space-between;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
   }
 
   #footer #footerBottom #bottomSocial a {
@@ -948,9 +977,6 @@ svg {
     width: 260%;
     height: 110%;
   }
-
-
-
 }
 
 
@@ -1173,6 +1199,10 @@ svg {
   #left p {
     font-size: 17px;
   }
+
+    /* --- Balls --- */
+  .ball1 { width: 400px; height: 400px; }
+  .ball2 { width: 400px; height: 280px; }
 
   /* --- Page 2 --- */
   #page2 video {

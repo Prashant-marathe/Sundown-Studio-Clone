@@ -1,57 +1,94 @@
-# Sundown Studio Clone 🎨
+# Sundown Studio Clone 🌅
 
-A front-end development project replicating the award-winning, highly interactive website design of **Sundown Studio**. This project focuses heavily on advanced CSS layouts, smooth transitions, custom cursor interactions, and responsive web aesthetics.
+A pixel-perfect UI clone of [Sundown Studio](https://www.sundown-studio.com/) — an award-winning multi-disciplinary creative agency. Built as a frontend practice project focusing on high-end typography, fluid animations, and immersive interactive design.
 
-🚀 **[View Live Deployment](https://sundown-studio-clone-teal.vercel.app/)**
+![Project Preview](./8.%20Sundown%20Studio%20Clone/assets/preview1.png)
+
+---
+
+![Project Preview](./8.%20Sundown%20Studio%20Clone/assets/preview2.png)
+
+
+## 🔗 Live Demo
+
+👉 [sundown-studio-clone-teal.vercel.app](https://sundown-studio-clone-teal.vercel.app/)
 
 ---
 
 ## ✨ Features
-* **Immersive Interactive Design:** Custom-built mouse tracking effects and smooth hover-state animations.
-* **Fluid Layouts:** Fully responsive framework utilizing a mix of CSS Flexbox and Grid to look stunning across desktop, tablet, and mobile screens.
-* **Modern Typography & Motion:** Meticulously replicated text styling and transition states to mimic the original high-end agency feel.
-* **Vanilla Architecture:** Built purely with structural HTML, semantic CSS styling, and lightweight execution scripts.
+
+- Pixel-perfect clone of the Sundown Studio landing page
+- Fully responsive across mobile, tablet, and desktop
+- Custom mouse tracking effects and smooth hover animations
+- Marquee-style scrolling elements
+- Subtle CSS keyframe animations for a premium feel
+- Clean semantic HTML structure
 
 ---
 
-## 🛠️ Tech Stack
-* **Markup:** HTML5 (Semantic Structure)
-* **Styling:** CSS3 (Custom Properties, Flexbox, Grid, Keyframes)
-* **Scripting:** Vanilla JavaScript (ES6+ DOM manipulation and event tracking)
-* **Hosting:** Vercel (Edge Network Distribution)
+## 🛠️ Built With
+
+- HTML5
+- CSS3 (Flexbox, Grid, Custom Properties, Keyframes)
+- JavaScript (Vanilla ES6+)
 
 ---
 
-## 📁 Directory Architecture
-The production assets are neatly organized within the workspace folder:
-```text
+## 📁 Project Structure
+
+```
 8. Sundown Studio Clone/
-├── assets/          # Project images, SVGs, and branding assets
-├── index.html       # Primary application gateway & layout structure
-├── style.css        # Layout structure, animations, and typography rules
+├── assets/          # Images, SVGs, and branding assets
+├── index.html       # Main HTML file
+├── style.css        # Styles, animations, and typography
 └── script.js        # Event listeners and interactive logic
-
 ```
 
 ---
 
-## 💻 Local Setup & Installation
+## 🚀 Getting Started
 
-If you would like to run this project locally, follow these simple steps:
-
-1. **Clone the repository:**
+### Running Locally
 
 ```bash
-   git clone [https://github.com/Prashant-marathe/Sundown-Studio-Clone.git](https://github.com/Prashant-marathe/Sundown-Studio-Clone.git)
+# Clone the repo
+git clone https://github.com/Prashant-marathe/Sundown-Studio-Clone.git
 
+# Navigate into the project folder
+cd "8. Sundown Studio Clone"
 ```
 
-2. **Navigate to the workspace folder:**
+Then open `index.html` in your browser using Live Server in VS Code, or:
 
 ```bash
-   cd "8. Sundown Studio Clone"
-
+npx serve .
 ```
 
-3. **Launch the site:**
-Simply open the `index.html` file directly in any modern browser, or run it through an extension like *Live Server* in VS Code for live-reloading changes.
+---
+
+## 📸 Screenshots
+
+|Desktop View|Mobile View|
+|---|---|
+|![Desktop](./8.%20Sundown%20Studio%20Clone/assets/preview1.png)|![Mobile](./8.%20Sundown%20Studio%20Clone/assets/mobile-preview.png)|
+
+
+---
+
+## 🔜 Upcoming
+
+> **Migration to Tailwind CSS** — This project will be migrated to Tailwind CSS as a personal practice exercise. Stay tuned!
+
+---
+
+## 👤 Author
+
+**Prashant Marathe**
+
+- GitHub: [@Prashant-marathe](https://github.com/Prashant-marathe)
+
+---
+
+## 📝 License
+
+This project is for educational purposes only. Sundown Studio is a product of [Sundown Studio](https://www.sundown-studio.com/).
